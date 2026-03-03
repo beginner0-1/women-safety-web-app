@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WOMEN-SAFETY</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-left">
+    <span class="nav-logo">Women Safety</span>
+    <img src="women.jpeg" alt="logo" class="nav-icon">
+    <span class ="nav-tagline">- For Women</span>
+    </div>
+    <ul class="nav-links">
+        <li><a href="#" id="homeLink">Home</a></li>
+        
+        <li><a href="#" id="locationLink">Location</a></li>
+        <li><a href="#">Settings</a></li>
+    </ul>
+    
+</nav>
+<!-- SETTINGS SECTION -->
+<div id="settingsSection" class="settings-section" style="display:none;">
+
+    <!-- OPTIONS -->
+    <div id="settingsOptions">
+
+    <div class="settings-box" onclick="goAbout()">
+        📘 About
+    </div>
+
+    <div class="settings-box" onclick="openUpdate()">
+        ✏️ Update Emergency Message
+    </div>
+
+</div>
+   
+
+    <!-- Update Message Section (Hidden Initially) -->
+    <div id="updateSection" class="settings-card" style="display:none;">
+        <h3>Update Emergency Message</h3>
+        <textarea id="customMessage" placeholder="Enter your emergency message here..."></textarea>
+        <button onclick="saveMessage()">Save Message</button>
+        <button onclick="goBack()">Back</button>
+    </div>
+
+</div>
+   
+
+</div>
+<button id="contactsBtn">Contacts</button>
+
+<!-- View Section -->
+<div id="viewSection" style="display:none;">
+    <h3>Emergency Contacts Already Added ✅</h3>
+    <div id="savedList"></div>
+    <button  id="updateContactsBtn" onclick="updateContacts()">Update Contacts</button>
+</div>
+
+<!-- Add Section -->
+<div id="addSection" style="display:none;">
+    <h3>Add Emergency Contacts</h3>
+
+    <input type="text" id="contact1" placeholder="Contact 1">
+    <input type="text" id="contact2" placeholder="Contact 2">
+    <input type="text" id="contact3" placeholder="Contact 3">
+    <input type="text" id="contact4" placeholder="Contact 4">
+    <input type="text" id="contact5" placeholder="Contact 5">
+
+    <button onclick="saveContacts()">Save Contacts</button>
+</div>
+<div class="main-action-area">
+
+    <div class="container">
+        <h1 class="logo"> Women safety</h1>
+        <p class="tagline">Your safety is our responsibility</p>
+
+        <button id="sosButton" class="sos-btn">SOS</button>
+
+        <p id="statusEn"></p>
+        <p id="statusHi"></p>
+    </div>
+
+    <!-- Contact Button (separate box) -->
+    
+
+</div>
+    
+<section class="how-to-use">
+    <h2>How to Use</h2>
+
+    <div class="steps">
+        <div class="step">
+            <span>1</span>
+            <p>Press the SOS button in case of emergency.</p>
+        </div>
+
+        <div class="step">
+            <span>2</span>
+            <p>Your live location will be captured automatically.</p>
+        </div>
+
+        <div class="step">
+            <span>3</span>
+            <p>Emergency contacts will receive your alert instantly.</p>
+        </div>
+
+        <div class="step">
+            <span>4</span>
+            <p>Move to a safe place and wait for assistance.</p>
+        </div>
+    </div>
+</section>
+    <script src="script.js"></script>
+</body>
+</html>
